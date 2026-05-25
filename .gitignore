@@ -1,0 +1,5 @@
+credentials.json
+app/library.db
+.DS_Store
+__pycache__/
+*.pyc
